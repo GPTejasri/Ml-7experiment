@@ -1,0 +1,31 @@
+name,year,selling_price,km_driven,fuel,seller_type,transmission,owner
+Maruti 800 AC,2007,60000,70000,Petrol,Individual,Manual,First Owner
+Hyundai i20 Magna,2014,350000,45000,Petrol,Individual,Manual,Second Owner
+Honda City i VTEC,2016,650000,32000,Petrol,Dealer,Manual,First Owner
+Maruti Swift Dzire VDI,2015,450000,80000,Diesel,Individual,Manual,First Owner
+Tata Indica Vista,2012,180000,90000,Diesel,Individual,Manual,Second Owner
+Toyota Innova 2.5,2013,750000,110000,Diesel,Dealer,Manual,First Owner
+Hyundai Grand i10,2017,420000,38000,Petrol,Individual,Manual,First Owner
+Maruti Alto 800,2018,300000,25000,Petrol,Individual,Manual,First Owner
+Ford Ecosport,2016,620000,55000,Diesel,Dealer,Manual,Second Owner
+Renault Kwid,2019,380000,18000,Petrol,Individual,Manual,First Owner
+Mahindra Scorpio SLE,2014,580000,95000,Diesel,Dealer,Manual,Second Owner
+Maruti Baleno,2018,550000,30000,Petrol,Individual,Manual,First Owner
+Hyundai Verna,2015,500000,60000,Diesel,Individual,Manual,Second Owner
+Honda Amaze,2017,480000,42000,Petrol,Dealer,Manual,First Owner
+Maruti Wagon R,2016,320000,50000,Petrol,Individual,Manual,First Owner
+Volkswagen Polo,2015,390000,65000,Diesel,Dealer,Manual,Second Owner
+Tata Tiago,2019,430000,22000,Petrol,Individual,Manual,First Owner
+Toyota Etios,2013,350000,85000,Diesel,Individual,Manual,Third Owner
+Maruti Celerio,2020,520000,15000,Petrol,Dealer,Automatic,First Owner
+Hyundai Creta,2018,950000,35000,Diesel,Dealer,Manual,First Owner
+Maruti Swift,2012,250000,100000,Petrol,Individual,Manual,Second Owner
+Honda Jazz,2016,520000,48000,Petrol,Dealer,Manual,First Owner
+Mahindra Bolero,2011,300000,120000,Diesel,Individual,Manual,Third Owner
+Kia Seltos,2021,1250000,12000,Petrol,Dealer,Automatic,First Owner
+Maruti Ertiga,2017,650000,52000,Diesel,Individual,Manual,First Owner
+Datsun RediGO,2018,250000,40000,Petrol,Individual,Manual,Second Owner
+Hyundai Santro,2009,110000,95000,Petrol,Individual,Manual,Third Owner
+Tata Nexon,2020,780000,28000,Diesel,Dealer,Manual,First Owner
+Maruti Ritz,2012,210000,75000,Diesel,Individual,Manual,Second Owner
+Honda Civic,2010,280000,105000,Petrol,Dealer,Manual,Third Owner
